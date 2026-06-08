@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: Apache-2.0
 
-FROM ghcr.io/yannh/kubeconform:v0.7.0-alpine
+FROM ghcr.io/yannh/kubeconform:v0.8.0-alpine
 
 LABEL org.opencontainers.image.authors="Johannes Kastl ARS <johannes.kastl@ars.de>" \
       org.opencontainers.image.source="https://github.com/kastl-ars/container_image_kubeconform_with_helm" \
